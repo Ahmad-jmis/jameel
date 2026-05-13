@@ -1,0 +1,10 @@
+{
+  "name": "claude-mastery",
+  "version": "1.0.0",
+  "description": "Skills for mastering the Claude ecosystem: API patterns, prompt engineering, agent design, and skill authoring",
+  "author": {
+    "name": "Jameel",
+    "email": ""
+  },
+  "license": "MIT"
+}
